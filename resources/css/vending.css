@@ -1,0 +1,65 @@
+body{
+    background:#1b1b1b;
+    font-family: monospace;
+    color:white;
+    display:flex;
+    justify-content:center;
+}
+
+.container{
+    width:600px;
+    background:#2a2a2a;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 20px black;
+}
+
+h1{
+    text-align:center;
+    color:#00ff9c;
+    text-shadow:0 0 10px #00ff9c;
+}
+
+/* pantalla del carrito */
+#carrito{
+    background:black;
+    color:#00ff9c;
+    padding:10px;
+    margin-bottom:20px;
+    border-radius:5px;
+    font-size:14px;
+    min-height:40px;
+}
+
+/* productos como casillas */
+ul{
+    list-style:none;
+    padding:0;
+}
+
+li{
+    background:#3a3a3a;
+    margin:10px 0;
+    padding:15px;
+    border-radius:5px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border:2px solid #555;
+}
+
+/* botón estilo dispensador */
+button{
+    background:#ff2e63;
+    color:white;
+    border:none;
+    padding:8px 12px;
+    border-radius:4px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+button:hover{
+    background:#ff0044;
+    box-shadow:0 0 10px red;
+}
